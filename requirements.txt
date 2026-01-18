@@ -1,0 +1,6 @@
+pandas
+numpy
+torch
+scikit-learn
+
+I was running my code on Python 3.14.2 but will work on any version that allows for torch and scikit-learn
